@@ -1,0 +1,75 @@
+{
+  "name": "ordieu",
+  "version": "0.1.0-dev.6",
+  "description": "Generation-pinned local moderation engine and developer SDK",
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "check": "npm test && npm pack --dry-run",
+    "coverage": "node --test --experimental-test-coverage test/*.test.js",
+    "test:types": "tsc --noEmit -p tsconfig.json",
+    "coverage:strict": "node --test --experimental-test-coverage --test-coverage-lines=99 --test-coverage-branches=90 --test-coverage-functions=95 test/*.test.js"
+  },
+  "keywords": [
+    "moderation",
+    "case-management",
+    "audit",
+    "sqlite"
+  ],
+  "author": "StatLine, Inc.",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./sdk": {
+      "types": "./src/sdk/index.d.ts",
+      "import": "./src/sdk/index.js"
+    },
+    "./discord": {
+      "types": "./src/sdk/discord.d.ts",
+      "import": "./src/sdk/discord.js"
+    },
+    "./testing": {
+      "types": "./src/sdk/testing.d.ts",
+      "import": "./src/sdk/testing.js"
+    },
+    "./versioning": {
+      "types": "./src/versioning/index.d.ts",
+      "import": "./src/versioning/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "ordieu": "./app.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "files": [
+    "app.js",
+    "src/",
+    "README.md",
+    "CHANGELOG.md",
+    "MANIFEST.md",
+    "examples/",
+    "LEGACY.md",
+    "SDK.md",
+    "VERSIONING.md",
+    "test/",
+    "tsconfig.json",
+    "LICENSE"
+  ],
+  "private": true,
+  "types": "./src/index.d.ts",
+  "ordieu": {
+    "release": "dev.6",
+    "contract": "dev.6",
+    "versioning": "generation-drop",
+    "storeSchema": 3
+  }
+}

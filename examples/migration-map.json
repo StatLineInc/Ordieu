@@ -1,0 +1,12 @@
+{
+  "guilds": [
+    {
+      "id": "REPLACE_WITH_ACTUAL_GUILD_ID",
+      "name": "REPLACE_WITH_ACTUAL_GUILD_NAME",
+      "requestedToken": "EXA"
+    }
+  ],
+  "assignments": {
+    "1": "REPLACE_WITH_ACTUAL_GUILD_ID"
+  }
+}
